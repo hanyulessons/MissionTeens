@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Миссия «Шанхай» · Эпизод 1 · Прилёт</title>
+<style>
+:root{--bg:#dcebe6;--card:#f6fbf9;--ink:#14263a;--mut:#4d6272;--stamp:#c8372b;--gold:#e7b53c;--ok:#1f8a5b;--line:#14263a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1e2b;--card:#17293a;--ink:#eaf3f0;--mut:#9db3c0;--stamp:#ff6a58;--gold:#f0c35a;--ok:#4cc790;--line:#eaf3f0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1e2b;--card:#17293a;--ink:#eaf3f0;--mut:#9db3c0;--stamp:#ff6a58;--gold:#f0c35a;--ok:#4cc790;--line:#eaf3f0;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+header{max-width:760px;margin:0 auto;padding:10px 16px 0;display:flex;gap:8px;align-items:center;justify-content:space-between}
+header b{font-size:16px}
+header .r{display:flex;gap:6px}
+header button{min-height:36px;padding:4px 10px;font-size:15px;opacity:.8}
+.prog{max-width:760px;margin:6px auto 0;padding:0 16px}
+.prog div{height:8px;border:2px solid var(--line);border-radius:6px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--gold)}
+main{max-width:760px;margin:0 auto;padding:8px 16px 120px}
+h1{font-size:30px;line-height:1.15;margin:.2em 0 .3em}
+h2{font-size:22px;margin:.2em 0 .4em}
+.card{background:var(--card);border:2.5px solid var(--line);border-radius:18px;padding:20px;margin:14px 0;box-shadow:5px 5px 0 var(--line)}
+button{font:inherit;color:var(--ink);background:var(--card);border:2.5px solid var(--line);border-radius:14px;padding:12px 16px;cursor:pointer;min-height:48px}
+button:active{transform:translate(2px,2px)}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid var(--stamp);outline-offset:2px}
+.go{background:var(--gold);font-weight:700}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.opts button{font-size:20px}
+.ok{background:var(--ok)!important;color:#fff}
+.no{opacity:.45}
+.bad{border-color:var(--stamp);color:var(--stamp)}
+.big{font-size:84px;line-height:1.1;text-align:center;margin:6px 0}
+.hz{font-size:44px;line-height:1.2}
+.ear{font-size:26px;text-align:center;padding:22px 10px;border:2.5px dashed var(--line);border-radius:14px;margin:8px 0}
+.emo{font-size:72px;text-align:center}
+.pic{max-width:100%;border-radius:12px;display:block;margin:0 auto 10px}
+ruby rt{font-size:.8em;color:var(--mut)}
+.nopy ruby rt{visibility:hidden}
+.mut{color:var(--mut);font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.wc{text-align:center;padding:14px 8px}
+.wc .ru{font-size:18px;min-height:27px;color:var(--mut)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair button{font-size:20px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0;min-height:60px}
+.chips button{font-size:26px;padding:6px 12px}
+.line{border-bottom:3px solid var(--line);min-height:70px;padding-bottom:4px}
+.stamp{display:inline-block;border:3px solid var(--stamp);color:var(--stamp);border-radius:10px;padding:2px 10px;font-weight:800;transform:rotate(-6deg)}
+.adm{border-color:var(--stamp)}
+.adm .say{font-size:34px;line-height:1.3}
+input{font:inherit;color:var(--ink);background:var(--card);border:2.5px solid var(--line);border-radius:12px;padding:10px 12px;min-height:48px;width:150px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{border-bottom:1.5px solid var(--line);padding:6px 4px;vertical-align:top}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:2.5px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;justify-content:center}
+nav button{flex:1;max-width:220px}
+.toc{position:fixed;inset:0;background:var(--bg);z-index:9;overflow:auto;padding:calc(16px + env(safe-area-inset-top,0px)) 16px 40px}
+.toc>div{max-width:760px;margin:0 auto}
+.toc button{display:block;width:100%;text-align:left;margin:6px 0}
+.toc button.cur{background:var(--gold)}
+.hide{display:none}
+@media (max-width:480px){.opts{grid-template-columns:1fr}.big{font-size:68px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><b id="ttl"></b><span class="r" id="ctl"></span></header>
+<div class="prog"><div><i id="pb"></i></div></div>
+<div id="pw" class="prog"></div>
+<main id="app"></main>
+<nav><button id="prev">←</button><button id="toc">Слайды</button><button id="next" class="go">Дальше →</button></nav>
+<div id="tocp" class="toc hide"></div>
+<script>
+const D={"title":"Миссия «Шанхай» · Эпизод 1 · Прилёт","slides":[{"t":"story","emoji":"✈️","h":"Прилёт в Шанхай","text":["Самолёт коснулся полосы. Ты агент, и твоё первое задание начинается прямо у выхода из самолёта.","Впереди паспортный контроль. Офицер не говорит по-русски. Твой единственный инструмент это китайский.","Цель миссии: поздороваться, назвать своё имя, сказать, из какой ты страны, и не перепутать тоны."]},{"t":"quiz","check":true,"pass":3,"skip":1,"h":"Проверка на входе","intro":"Если это ты уже знаешь, пропустим новые слова.","qs":[{"ear":true,"o":["Привет","Спасибо","Пока","Извините"],"a":0},{"ear":true,"o":["Сколько тебе лет?","Как тебя зовут?","Откуда ты?","Как дела?"],"a":1},{"ear":true,"o":["Я учусь","Я иду домой","Я из России","Я агент"],"a":2}]},{"t":"cards","h":"Слова-пароли","items":[{"zh":[["你好","nǐ hǎo"]],"ru":"привет","emoji":"👋"},{"zh":[["我","wǒ"]],"ru":"я","emoji":"🙋"},{"zh":[["叫","jiào"]],"ru":"зовут, называюсь","emoji":"🏷️"},{"zh":[["名字","míngzi"]],"ru":"имя","emoji":"📛"},{"zh":[["什么","shénme"]],"ru":"что, какой","emoji":"❓"},{"zh":[["是","shì"]],"ru":"быть, являться","emoji":"🟰"},{"zh":[["人","rén"]],"ru":"человек","emoji":"🧑"},{"zh":[["中国","Zhōngguó"]],"ru":"Китай","emoji":"🇨🇳"},{"zh":[["俄罗斯","Éluósī"]],"ru":"Россия","emoji":"🇷🇺"},{"zh":[["哪国人","nǎguórén"]],"ru":"из какой страны","emoji":"🌍"},{"zh":[["谢谢","xièxie"]],"ru":"спасибо","emoji":"🙏"},{"zh":[["再见","zàijiàn"]],"ru":"до свидания","emoji":"🖐️"}]},{"t":"cards","h":"Секрет №1: четыре тона","text":"Один и тот же слог, но разная мелодия, и это уже разные слова. Нажми на карточку и посмотри.","items":[{"zh":[["妈","mā"]],"ru":"1 тон · ровно и высоко · мама","emoji":"➡️"},{"zh":[["麻","má"]],"ru":"2 тон · вверх · конопля","emoji":"↗️"},{"zh":[["马","mǎ"]],"ru":"3 тон · вниз и чуть вверх · лошадь","emoji":"↘️↗️"},{"zh":[["骂","mà"]],"ru":"4 тон · резко вниз · ругать","emoji":"↘️"}]},{"t":"story","emoji":"🗝️","h":"Секрет №2: как назвать себя","text":["\u003cb>Меня зовут…\u003c/b>\u003cbr>\u003cspan class=\"hz\">\u003cruby>我\u003crt>wǒ\u003c/rt>\u003c/ruby>\u003cruby>叫\u003crt>jiào\u003c/rt>\u003c/ruby> …\u003c/span>","\u003cb>Как тебя зовут?\u003c/b>\u003cbr>\u003cspan class=\"hz\">\u003cruby>你\u003crt>nǐ\u003c/rt>\u003c/ruby>\u003cruby>叫\u003crt>jiào\u003c/rt>\u003c/ruby>\u003cruby>什么\u003crt>shénme\u003c/rt>\u003c/ruby>\u003cruby>名字\u003crt>míngzi\u003c/rt>\u003c/ruby>？\u003c/span>","\u003cb>Я из России.\u003c/b>\u003cbr>\u003cspan class=\"hz\">\u003cruby>我\u003crt>wǒ\u003c/rt>\u003c/ruby>\u003cruby>是\u003crt>shì\u003c/rt>\u003c/ruby>\u003cruby>俄罗斯\u003crt>Éluósī\u003c/rt>\u003c/ruby>\u003cruby>人\u003crt>rén\u003c/rt>\u003c/ruby>\u003c/span>","Порядок слов в вопросе такой же, как в ответе: на место «что» ставится вопросительное слово, ничего не переставляем."]},{"t":"quiz","h":"Какой тон?","intro":"Слушай и выбери номер тона.","qs":[{"ear":true,"o":["1 · ➡️","2 · ↗️","3 · ↘️↗️","4 · ↘️"],"a":1},{"ear":true,"o":["1 · ➡️","2 · ↗️","3 · ↘️↗️","4 · ↘️"],"a":3},{"ear":true,"o":["1 · ➡️","2 · ↗️","3 · ↘️↗️","4 · ↘️"],"a":0},{"ear":true,"o":["1 · ➡️","2 · ↗️","3 · ↘️↗️","4 · ↘️"],"a":2},{"see":[["好","hǎo"]],"o":["1 · ➡️","2 · ↗️","3 · ↘️↗️","4 · ↘️"],"a":2}]},{"t":"match","h":"Найди пары","pairs":[[[["你好","nǐ hǎo"]],"привет"],[[["名字","míngzi"]],"имя"],[[["中国","Zhōngguó"]],"Китай"],[[["俄罗斯","Éluósī"]],"Россия"],[[["再见","zàijiàn"]],"до свидания"],[[["谢谢","xièxie"]],"спасибо"]]},{"t":"build","h":"Собери фразу","items":[{"ru":"Как тебя зовут?","words":[["你","nǐ"],["叫","jiào"],["什么","shénme"],["名字","míngzi"]]},{"ru":"Меня зовут Мин.","words":[["我","wǒ"],["叫","jiào"],["小明","Xiǎo Míng"]]},{"ru":"Я из России.","words":[["我","wǒ"],["是","shì"],["俄罗斯","Éluósī"],["人","rén"]]},{"ru":"Ты из какой страны?","words":[["你","nǐ"],["是","shì"],["哪国人","nǎguórén"]]}]},{"t":"quiz","h":"Игра: тоновый детектор","intro":"Офицер шепчет слова, а ты ловишь, какое именно. Тон меняет смысл!","qs":[{"ear":true,"o":["мама","конопля","лошадь","ругать"],"a":2},{"ear":true,"o":["мама","конопля","лошадь","ругать"],"a":0},{"ear":true,"o":["мама","конопля","лошадь","ругать"],"a":3},{"ear":true,"o":["мама","конопля","лошадь","ругать"],"a":1},{"ear":true,"o":["Как тебя зовут?","Из какой ты страны?","Привет!","Спасибо!"],"a":0},{"ear":true,"o":["Как тебя зовут?","Из какой ты страны?","Привет!","Спасибо!"],"a":1}]},{"t":"speak","emoji":"🛂","h":"Паспортный контроль","text":"Подойди к окошку. Офицер (это учитель) задаёт вопросы, а ты отвечаешь по-китайски.","lines":["Поздоровайся","Назови своё имя","Скажи, что ты из России","Попрощайся и скажи спасибо"]},{"t":"tc","h":"Карточки перевода","items":[{"ru":"Привет!","zh":[["你好","nǐ hǎo"]]},{"ru":"Меня зовут Мин.","zh":[["我","wǒ"],["叫","jiào"],["小明","Xiǎo Míng"]]},{"ru":"Как тебя зовут?","zh":[["你","nǐ"],["叫","jiào"],["什么","shénme"],["名字","míngzi"]]},{"ru":"Я из России.","zh":[["我","wǒ"],["是","shì"],["俄罗斯","Éluósī"],["人","rén"]]},{"ru":"Спасибо! До свидания!","zh":[["谢谢","xièxie"],["再见","zàijiàn"]]}]},{"t":"quiz","h":"Повтор: что мы знали из разведки","intro":"Короткая проверка памяти.","qs":[{"ear":true,"o":["Спасибо","Привет","Пока","Пожалуйста"],"a":0},{"ear":true,"o":["Привет","Спасибо","До свидания","Извините"],"a":2},{"see":[["你好","nǐ hǎo"]],"o":["привет","спасибо","пока","имя"],"a":0}]},{"t":"end","h":"Паспорт выдан","stamp":"ДОБРО ПОЖАЛОВАТЬ","text":"Офицер поставил штамп. Ты в Шанхае, миссия начата.","cando":["Я могу поздороваться и попрощаться","Я могу назвать своё имя и спросить имя","Я могу сказать, из какой я страны","Я отличаю четыре тона на слух"]}]};
+const SECRET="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";
+const S=D.slides;
+let i=0,admin=null,pwOpen=false,pwErr="",pinyin=true;
+const st=S.map(()=>({}));
+const $=document.getElementById("app");
+const ruby=p=>p.map(x=>x[1]?`<ruby>${x[0]}<rt>${x[1]}</rt></ruby>`:x[0]).join("");
+const shuf=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+const pic=s=>s.pic?`<img class="pic" src="${s.pic}" alt="" onerror="this.remove()">`:"";
+const paras=t=>(Array.isArray(t)?t:[t]).map(x=>`<p>${x}</p>`).join("");
+
+async function unlock(pw){
+ const raw=Uint8Array.from(atob(SECRET),c=>c.charCodeAt(0));
+ const km=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);
+ const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:raw.slice(0,16),iterations:150000,hash:"SHA-256"},km,{name:"AES-GCM",length:256},false,["decrypt"]);
+ const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:raw.slice(16,28)},key,raw.slice(28));
+ return JSON.parse(new TextDecoder().decode(pt));
+}
+function ctl(){
+ const c=document.getElementById("ctl"),p=document.getElementById("pw");
+ if(admin){c.innerHTML=`<button id="sh">Шпаргалка</button><button id="ou">Выйти</button>`;p.innerHTML="";
+  document.getElementById("sh").onclick=sheet;document.getElementById("ou").onclick=()=>{admin=null;draw()};return}
+ c.innerHTML=`<button id="lk" aria-label="Режим учителя">🔒</button>`;
+ document.getElementById("lk").onclick=()=>{pwOpen=!pwOpen;ctl()};
+ if(!pwOpen){p.innerHTML="";return}
+ p.innerHTML=`<div class="row" style="margin-top:8px"><input id="pi" type="password" inputmode="numeric" autocomplete="off" aria-label="Пароль"><button id="po">Войти</button><span class="mut">${pwErr}</span></div>`;
+ const pi=document.getElementById("pi");pi.focus();
+ const go=async()=>{try{admin=await unlock(pi.value);pwOpen=false;pwErr="";draw()}catch(e){pwErr="Неверный пароль";ctl()}};
+ document.getElementById("po").onclick=go;pi.onkeydown=e=>{if(e.key==="Enter")go()};
+}
+function banner(extra){
+ if(!admin)return"";const a=admin.s[i];if(!a&&!extra)return"";
+ const t=st[i],q=a&&a.qs&&a.qs[t.qi||0];
+ const say=(q&&q.say)||(a&&a.say),tip=[a&&a.tip,q&&q.tip].filter(Boolean).join("<br>");
+ if(!say&&!tip)return"";
+ return `<div class="card adm">${tip?`<p class="mut">${tip}</p>`:""}${say?`<div class="say">${say[0]}<br><span class="mut">${say[1]||""}</span></div>`:""}</div>`;
+}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));draw();window.scrollTo(0,0)}
+function next(){go(i+1+((st[i].jump)||0))}
+function draw(){
+ const s=S[i];
+ document.getElementById("ttl").textContent=D.title;
+ document.getElementById("pb").style.width=((i+1)/S.length*100)+"%";
+ document.getElementById("prev").disabled=i===0;
+ document.getElementById("next").disabled=i===S.length-1;
+ ctl();(R[s.t]||R.story)(s);
+}
+document.getElementById("prev").onclick=()=>go(i-1);
+document.getElementById("next").onclick=next;
+document.getElementById("toc").onclick=()=>{
+ const p=document.getElementById("tocp");p.classList.remove("hide");
+ p.innerHTML=`<div><button id="tc">Закрыть</button>${S.map((s,k)=>`<button data-k="${k}" class="${k===i?"cur":""}">${k+1}. ${s.h||s.t}</button>`).join("")}</div>`;
+ document.getElementById("tc").onclick=()=>p.classList.add("hide");
+ p.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{p.classList.add("hide");go(+b.dataset.k)});
+};
+function sheet(){
+ $.innerHTML=`<h1>Шпаргалка</h1><div class="card adm"><p class="mut">${admin.note||""}</p><table>${S.map((s,k)=>{const a=admin.s[k];if(!a)return"";
+  const rows=[];if(a.say)rows.push(`<b>${a.say[0]}</b> <span class="mut">${a.say[1]||""}</span>`);
+  (a.qs||[]).forEach((q,n)=>{if(q.say)rows.push(`${n+1}) <b>${q.say[0]}</b> <span class="mut">${q.say[1]||""}</span> → ${S[k].qs[n].o[S[k].qs[n].a]}`)});
+  return `<tr><td>${k+1}</td><td><b>${s.h||s.t}</b><br>${a.tip?`<span class="mut">${a.tip}</span><br>`:""}${rows.join("<br>")}</td></tr>`}).join("")}</table>
+  <p><button id="bk">Назад</button></p></div>`;
+ document.getElementById("bk").onclick=draw;
+}
+const R={};
+R.story=s=>{
+ $.innerHTML=`${banner()}<div class="card">${pic(s)}${s.emoji?`<div class="emo">${s.emoji}</div>`:""}${s.h?`<h1>${s.h}</h1>`:""}${paras(s.text||"")}</div>`;
+};
+R.cards=s=>{
+ const t=st[i];t.open=t.open||{};
+ $.innerHTML=`${banner()}<h2>${s.h||""}</h2>${s.text?`<p>${s.text}</p>`:""}<div class="grid">${s.items.map((c,k)=>`<button class="card wc" data-k="${k}">${pic(c)}${c.emoji?`<div class="emo" style="font-size:44px">${c.emoji}</div>`:""}<div class="hz">${ruby(c.zh)}</div><div class="ru">${t.open[k]?c.ru:"&nbsp;"}</div></button>`).join("")}</div><p class="mut">Нажми на карточку, чтобы увидеть перевод.</p>`;
+ $.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{t.open[b.dataset.k]=!t.open[b.dataset.k];R.cards(s)});
+};
+R.quiz=s=>{
+ const t=st[i];t.qi=t.qi||0;t.ok=t.ok||0;t.idk=t.idk||0;t.run=t.run||0;t.n=t.n||0;
+ if(t.fin){
+  const pass=s.check&&t.ok>=(s.pass||s.qs.length);
+  if(pass)t.jump=s.skip||0;
+  $.innerHTML=`${banner()}<div class="card"><h2>${s.h||"Готово"}</h2><p>Верно: ${t.ok} из ${s.qs.length}.</p>${pass?`<p>Это ты уже знаешь${t.jump?`, пропускаем слайдов: ${t.jump}`:""}.</p>`:""}<div class="row"><button id="again">Ещё раз</button><button class="go" id="nx">Дальше →</button></div></div>`;
+  document.getElementById("again").onclick=()=>{st[i]={};draw()};document.getElementById("nx").onclick=next;return;
+ }
+ const Q=s.qs[t.qi];t.lock=false;
+ const face=Q.see?`<div class="big ${pinyin?"":"nopy"}">${ruby(Q.see)}</div>`:Q.ear?`<div class="ear">👂 Слушай учителя</div>`:`<p class="hz" style="font-size:28px">${Q.text||""}</p>`;
+ $.innerHTML=`${banner()}<div class="card"><h2>${s.h||""}</h2><p>${s.intro||""}</p><p class="mut">Вопрос ${t.qi+1} из ${s.qs.length}</p>${face}
+ <div class="opts">${Q.o.map((o,k)=>`<button data-k="${k}">${o}</button>`).join("")}</div>
+ <div class="row"><button id="idk">Не знаю</button>${Q.see?`<button id="pt">Пиньинь: ${pinyin?"вкл":"выкл"}</button>`:""}</div></div>`;
+ if(Q.see)document.getElementById("pt").onclick=()=>{pinyin=!pinyin;R.quiz(s)};
+ const bs=[...$.querySelectorAll(".opts button")];
+ const ans=k=>{
+  if(t.lock)return;t.lock=true;
+  if(k===-1){t.idk++;t.run++}else if(k===Q.a){t.ok++;t.run=0;bs[k].classList.add("ok")}
+  else{t.run=0;bs.forEach((b,n)=>{if(n!==Q.a)b.classList.add("no")});bs[Q.a].classList.add("ok")}
+  setTimeout(()=>{if((s.check&&t.run>=2)||t.qi+1>=s.qs.length)t.fin=true;else t.qi++;R.quiz(s)},k===-1?500:1000);
+ };
+ bs.forEach((b,k)=>b.onclick=()=>ans(k));document.getElementById("idk").onclick=()=>ans(-1);
+};
+R.match=s=>{
+ const t=st[i];t.done=t.done||{};t.ord=t.ord||shuf(s.pairs.map((_,k)=>k));
+ const all=Object.keys(t.done).length===s.pairs.length;
+ $.innerHTML=`${banner()}<h2>${s.h||""}</h2><p>${s.text||"Найди пары."}</p><div class="pair"><div>${s.pairs.map((p,k)=>`<button class="card wc ${t.done[k]?"ok":""} ${t.sel===k?"go":""}" style="width:100%;margin:6px 0" data-l="${k}" ${t.done[k]?"disabled":""}><span class="hz">${ruby(p[0])}</span></button>`).join("")}</div>
+ <div>${t.ord.map(k=>`<button class="card wc ${t.done[k]?"ok":""}" style="width:100%;margin:6px 0;min-height:98px" data-r="${k}" ${t.done[k]?"disabled":""}>${s.pairs[k][1]}</button>`).join("")}</div></div>${all?`<div class="card"><b>Все пары найдены!</b></div>`:""}`;
+ $.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{t.sel=+b.dataset.l;R.match(s)});
+ $.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{if(t.sel==null)return;
+  if(+b.dataset.r===t.sel){t.done[t.sel]=1;t.sel=null;R.match(s)}else{b.classList.add("bad");setTimeout(()=>{t.sel=null;R.match(s)},500)}});
+};
+R.build=s=>{
+ const t=st[i];t.k=t.k||0;const it=s.items[t.k];
+ if(!t.bank){t.bank=shuf(it.words.map((_,k)=>k));t.ans=[];t.res=""}
+ const w=k=>ruby([it.words[k]]);
+ $.innerHTML=`${banner()}<div class="card"><h2>${s.h||""}</h2><p>${s.text||"Собери фразу."}</p><p><b>${it.ru}</b></p>
+ <div class="line chips">${t.ans.map((k,n)=>`<button data-a="${n}" class="${t.res==="ok"?"ok":t.res==="bad"?"bad":""}">${w(k)}</button>`).join("")}</div>
+ <div class="chips">${t.bank.filter(k=>!t.ans.includes(k)).map(k=>`<button data-b="${k}">${w(k)}</button>`).join("")}</div>
+ <div class="row"><button id="ck">Проверить</button>${t.k+1<s.items.length?`<button class="go" id="nq">Следующая</button>`:""}</div></div>`;
+ $.querySelectorAll("[data-b]").forEach(b=>b.onclick=()=>{t.ans.push(+b.dataset.b);t.res="";R.build(s)});
+ $.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{t.ans.splice(+b.dataset.a,1);t.res="";R.build(s)});
+ document.getElementById("ck").onclick=()=>{t.res=t.ans.length===it.words.length&&t.ans.every((k,n)=>k===n)?"ok":"bad";R.build(s)};
+ const nq=document.getElementById("nq");if(nq)nq.onclick=()=>{t.k++;t.bank=null;R.build(s)};
+};
+R.tc=s=>{
+ const t=st[i];t.k=t.k||0;const it=s.items[t.k];
+ $.innerHTML=`${banner()}<div class="card"><h2>${s.h||"Переведи"}</h2><p class="mut">${t.k+1} из ${s.items.length}</p><p style="font-size:26px"><b>${it.ru}</b></p>
+ <div class="big" style="font-size:52px;min-height:90px">${t.show?ruby(it.zh):""}</div>
+ <div class="row"><button id="sw">${t.show?"Скрыть":"Показать китайский"}</button>${t.k+1<s.items.length?`<button class="go" id="nx">Следующая</button>`:""}</div></div>`;
+ document.getElementById("sw").onclick=()=>{t.show=!t.show;R.tc(s)};
+ const nx=document.getElementById("nx");if(nx)nx.onclick=()=>{t.k++;t.show=false;R.tc(s)};
+};
+R.speak=s=>{
+ const t=st[i];
+ $.innerHTML=`${banner()}<div class="card">${s.emoji?`<div class="emo">${s.emoji}</div>`:""}<h2>${s.h||"Задание"}</h2>${paras(s.text||"")}${s.lines?`<ul>${s.lines.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}
+ <button id="dn" class="${t.done?"ok":""}">${t.done?"Выполнено ✓":"Задание выполнено"}</button></div>`;
+ document.getElementById("dn").onclick=()=>{t.done=!t.done;R.speak(s)};
+};
+R.end=s=>{
+ const t=st[i];t.c=t.c||{};
+ $.innerHTML=`${banner()}<div class="card"><div class="emo">${s.emoji||"🏁"}</div><h1>${s.h||"Эпизод пройден"}</h1>${paras(s.text||"")}<span class="stamp">${s.stamp||"ШТАМП"}</span>
+ ${s.cando?`<h2 style="margin-top:18px">Теперь я умею</h2>${s.cando.map((x,k)=>`<p><button data-c="${k}" class="${t.c[k]?"ok":""}" style="min-height:36px;padding:2px 10px">${t.c[k]?"✓":"○"}</button> ${x}</p>`).join("")}`:""}</div>`;
+ $.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{t.c[b.dataset.c]=!t.c[b.dataset.c];R.end(s)});
+};
+draw();
+</script>
+</body>
+</html>
